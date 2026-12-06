@@ -51,4 +51,4 @@ En C-SCAN y C-LOOK el salto de retorno del cabezal cuenta como movimiento
 
 ## Autor
 
-Nombre del estudiante — Sistemas Operativos
+Jose Carlos — Sistemas Operativos
