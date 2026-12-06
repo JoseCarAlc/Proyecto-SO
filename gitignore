@@ -1,0 +1,19 @@
+# NetBeans (proyecto Ant)
+/build/
+/dist/
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# NetBeans (proyecto Maven)
+/target/
+nb-configuration.xml
+
+# Compilados y registros
+*.class
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
